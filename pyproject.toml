@@ -1,0 +1,19 @@
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.13"
+cryptoxlib-aio = {path = "third_party/cryptoxlib-aio"}
+fastapi = "^0.115.11"
+pydantic = "^2.10.6"
+colorama = "^0.4.6"
+sortedcontainers = "^2.4.0"
+
+
+[tool.black]
+line-length = 120
+extend-exclude = "^/third_party/"
+
+[tool.isort]
+profile = "black"
+extend_skip_glob = ["/third_party/**"]
